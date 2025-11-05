@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BCC — Банк ЦентрКредит</title>
+  <meta name="description" content="Банк ЦентрКредит стиліндегі оқу үлгісіндегі сайт — тест тапсыру үшін.">
+  <style>
+    :root{
+      --bg:#e9f5ee;
+      --card:#ffffff;
+      --accent:#006c3b;
+      --muted:#3a4f3f;
+      --glass: rgba(0,108,59,0.03);
+      --success:#16a34a;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, "Helvetica Neue", Arial;
+      background:linear-gradient(180deg,#f8fff9,var(--bg));
+      color:#1b2b1c;
+      line-height:1.5;
+    }
+
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:14px 0;
+    }
+
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{
+      width:52px;
+      height:52px;
+      border-radius:8px;
+      background:linear-gradient(135deg,var(--accent),#00994f);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:800;
+      color:#fff;
+      font-size:18px;
+    }
+
+    nav{display:flex;gap:18px}
+    nav a{
+      color:var(--muted);
+      text-decoration:none;
+      font-weight:600;
+    }
+    nav a:hover{
+      color:var(--accent);
+    }
+
+    .btn{
+      background:var(--accent);
+      color:#fff;
+      padding:10px 14px;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:700;
+      border:none;
+      cursor:pointer;
+    }
+    .btn:hover{background:#00994f}
+
+    .hero{
+      display:grid;
+      grid-template-columns:1fr 360px;
+      gap:24px;
+      align-items:center;
+      padding:28px 0;
+    }
+
+    .hero-left{background:transparent}
+    h1{margin:0 0 10px;font-size:30px;color:var(--accent)}
+    p.lead{margin:0 0 16px;color:var(--muted);max-width:680px}
+
+    .card{
+      background:var(--card);
+      padding:18px;
+      border-radius:12px;
+      box-shadow:0 2px 6px rgba(0,0,0,0.05);
+      border:1px solid rgba(0,108,59,0.1);
+    }
+
+    .features{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:16px;
+      margin-top:18px;
+    }
+
+    .muted{color:var(--muted);font-size:14px}
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:12px;
+    }
+    th,td{
+      padding:10px;
+      text-align:left;
+      border-bottom:1px solid rgba(0,108,59,0.1);
+    }
+    th{background:#f1fbf5;color:var(--accent)}
+
+    .calc-row{display:flex;gap:8px}
+    input,select,textarea{
+      background:#f9fefb;
+      border:1px solid rgba(0,108,59,0.2);
+      padding:10px;
+      border-radius:8px;
+      color:inherit;
+    }
+
+    .branches{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:12px;
+      margin-top:12px;
+    }
+
+    .thumb{
+      height:110px;
+      border-radius:8px;
+      background:linear-gradient(135deg,#bff0c8,#eafff1);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:var(--accent);
+      font-weight:700;
+    }
+
+    footer{
+      margin-top:28px;
+      color:var(--muted);
+      font-size:13px;
+      padding:16px 0;
+      border-top:1px solid rgba(0,108,59,0.1);
+    }
+
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .logo{width:44px;height:44px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">BCC</div>
+        <div>
+          <div style="font-weight:800;color:var(--accent)">Банк ЦентрКредит</div>
+          <div style="font-size:12px;color:var(--muted)">Сенімді қаржы серіктесіңіз</div>
+        </div>
+      </div>
+
+      <nav id="nav">
+        <a href="#home">Басты бет</a>
+        <a href="#products">Өнімдер</a>
+        <a href="#rates">Қызметтер</a>
+        <a href="#branches">Бөлімшелер</a>
+        <a href="#contact">Байланыс</a>
+      </nav>
+
+      <div style="display:flex;gap:10px;align-items:center">
+        <a class="btn" href="#online">Банк</a>
+        <button class="btn" style="background:transparent;border:1px solid var(--accent);color:var(--accent)">KZ</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-left">
+          <h1>Адамдар мен бизнеске арналған қаржы</h1>
+          <p class="lead">Банк ЦентрКредит жеке тұлғаларға, кәсіпкерлерге және ірі компанияларға арналған кең ауқымды қаржылық өнімдер мен қызметтерді ұсынады.</p>
+
+          <div class="features">
+            <div class="card">
+              <h3>Несиелер</h3>
+              <p class="muted">Тұтынушылық, автонесие, ипотека — клиентке арналған жылдам шешімдер.</p>
+            </div>
+            <div class="card">
+              <h3>Депозиттер</h3>
+              <p class="muted">Әр түрлі валюта мен мерзімге арналған сенімді салымдар.</p>
+            </div>
+            <div class="card">
+              <h3>Бизнес-қызметтер</h3>
+              <p class="muted">Жеке кәсіпкерлер мен компанияларға арналған банк қызметтері.</p>
+            </div>
+          </div>
+
+          <section id="rates" style="margin-top:18px">
+            <div class="card">
+              <h3 style="color:var(--accent)">Ағымдағы мөлшерлемелер</h3>
+              <table>
+                <thead><tr><th>Өнім</th><th>Мөлшерлеме</th><th>Мерзім</th></tr></thead>
+                <tbody>
+                  <tr><td>Тұтынушылық несие</td><td>12–38% (ЖТСМ 30,11–46%)</td><td>5 жылға дейін</td></tr>
+                  <tr><td>Ипотека</td><td>20%–22,5% (ГЭСВ 22,4%–25%)</td><td>15 жылға дейін</td></tr>
+                  <tr><td>Депозит «Рахмет»</td><td>13,10%–17,00%</td><td>3, 6 және 12 ай</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+
+        <aside class="card">
+          <h4 style="color:var(--accent)">Несие калькуляторы</h4>
+          <div>
+            <div class="calc-row"><input id="loanAmount" type="number" placeholder="Сома, ₸" value="1000000"><input id="loanTerm" type="number" placeholder="Ай" value="24"></div>
+            <div class="calc-row" style="margin-top:8px"><input id="loanRate" type="number" placeholder="Мөлшерлеме %" value="12"></div>
+            <div style="margin-top:8px;display:flex;gap:8px"><button class="btn" onclick="calcLoan()">Есептеу</button><div id="loanResult" class="muted" style="align-self:center"></div></div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="products" style="margin-top:18px">
+        <h2 style="color:var(--accent)">Банк өнімдері</h2>
+        <div class="features">
+          <div class="card"><h3>«BCC Стандарт» картасы</h3><p class="muted">Жылдам төлем, қолма-қол алу және кэшбэк.</p></div>
+          <div class="card"><h3>Жастар депозиті</h3><p class="muted">Студенттер мен жастарға арналған жоғары мөлшерлеме.</p></div>
+          <div class="card"><h3>Корпоративтік пакет</h3><p class="muted">Шағын және орта бизнеске арналған шешімдер.</p></div>
+        </div>
+      </section>
+
+      <section id="branches" style="margin-top:18px">
+        <h2 style="color:var(--accent)">Бөлімшелер</h2>
+        <div class="branches">
+          <div class="card"><strong>ул. Казыбек би, 182 — Орталық бөлімше №0108</strong><div class="muted">Дс–Жм: 9:00–18:00<br>Сенбі: 09:00–16:00<br>Жексенбі: Демалыс</div></div>
+          <div class="card"><strong>ул. Казыбек би, 109 А — Бөлімше №0708</strong><div class="muted">Дс–Жм: 9:00–18:00<br>Сенбі: 09:00–16:00<br>Жексенбі: Демалыс</div></div>
+          <div class="card"><strong>Микрорайон Самал, 31 — Бөлімше №0208</strong><div class="muted">Дс–Жм: 9:00–18:00<br>Сенбі: 09:00–16:00<br>Жексенбі: Демалыс</div></div>
+          <div class="card"><strong>ул. Сатпаева, 1 Б — Бөлімше №0408</strong><div class="muted">Дс–Жм: 9:00–18:00<br>Сенбі: 09:00–16:00<br>Жексенбі: Демалыс</div></div>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:18px">
+        <h2 style="color:var(--accent)">Байланыс</h2>
+        <div class="card">
+          <p class="muted">Телефон: 505<br>Электронды пошта: info@bcc.kz</p>
+          <p class="muted">Бас кеңсе: ул. Казыбек би, 182</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>© <span id="year"></span> Банк ЦентрКредит</div>
+        <div class="muted">Барлық құқықтар қорғалған</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function calcLoan(){
+      const A = Number(document.getElementById('loanAmount').value) || 0;
+      const n = Number(document.getElementById('loanTerm').value) || 1;
+      const rate = (Number(document.getElementById('loanRate').value) || 0)/100/12;
+      const payment = rate>0 ? (A*rate)/(1-Math.pow(1+rate,-n)) : A/n;
+      if(!isFinite(payment)){
+        document.getElementById('loanResult').textContent = 'Енгізуді тексеріңіз';
+        return;
+      }
+      document.getElementById('loanResult').textContent = 'Ай сайынғы төлем: ' + Math.round(payment).toLocaleString() + ' ₸';
+    }
+  </script>
+</body>
+</html>
